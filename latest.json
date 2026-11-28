@@ -1,21 +1,21 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.20",
- "date": "2026-11-25",
- "sha256": "1784df0906b0c49744af0ff4c792c41427bdfd4d054ed8efeffcd6f319033398",
- "size": 226521991,
+ "version": "0.5.21",
+ "date": "2026-11-28",
+ "sha256": "65be8bc8f792030dc85474acdb48b1d43a7297731f9d65fb5e4963ee13ff8a25",
+ "size": 226519774,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.20.exe.011"
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.21.exe.011"
  ],
- "notes": "Perbaikan error 'access violation reading 0x0000000000000008' saat analisis di v0.5.19: geometri apa adanya dicoba lebih dulu (seperti v0.5.18); penyambungan dengan toleransi hanya dipakai sebagai pemulihan bila mesher gagal."
+ "notes": "Meshing tidak lagi berjalan berjam-jam lalu crash dump: pengulangan mesher dibatasi, peralihan otomatis ke metode cadangan dimatikan, permukaan yang tidak bisa di-mesh dicoba dengan geometri lain atau dilewati dengan peringatan yang menyebut namanya."
 }
