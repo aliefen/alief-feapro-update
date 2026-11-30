@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.4.2",
- "date": "2026-11-16",
- "file": "ALIEF_FEA_Rhino_v1.4.2.zip",
- "sha256": "854ca16c5289cddb7d6091d3b99f4f925363d7445792927e2c1a83c4eeafcc81",
- "size": 2000170,
- "notes": "1.4.2: ujung profil yang bertemu di sudut dipotong mitre sehingga menyatu penuh (3D View, AF_3DProfiles). 1.4.1: toolbar muncul kembali setelah update."
+ "version": "1.5.0",
+ "date": "2026-11-30",
+ "file": "ALIEF_FEA_Rhino_v1.5.0.zip",
+ "sha256": "107b8ffee97a540165e06f3ffe52afc87dc1eb0a8598cacad21cd11cbb8769ec",
+ "size": 2021619,
+ "notes": "1.5.0: AF_Solids - pelat dan profil ditulis ke model sebagai solid nyata supaya tampil di 3D PDF ALIEF PDF PRO (AF_SolidsOff untuk menghapus)."
 }
