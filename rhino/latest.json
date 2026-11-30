@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.5.0",
+ "version": "1.5.1",
  "date": "2026-11-30",
- "file": "ALIEF_FEA_Rhino_v1.5.0.zip",
- "sha256": "107b8ffee97a540165e06f3ffe52afc87dc1eb0a8598cacad21cd11cbb8769ec",
- "size": 2021619,
- "notes": "1.5.0: AF_Solids - pelat dan profil ditulis ke model sebagai solid nyata supaya tampil di 3D PDF ALIEF PDF PRO (AF_SolidsOff untuk menghapus)."
+ "file": "ALIEF_FEA_Rhino_v1.5.1.zip",
+ "sha256": "3ff0e1d912c5cb5421e2350a5fb94b55dec76a40625139bbd00f7ef6b47900d8",
+ "size": 2022150,
+ "notes": "1.5.1: property index bisa dikecilkan / diminimize (ikon Index: Full > Small > Minimized > Off). 1.5.0: AF_Solids - solid nyata untuk 3D PDF ALIEF PDF PRO."
 }
