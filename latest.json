@@ -1,21 +1,21 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.21",
- "date": "2026-11-28",
- "sha256": "65be8bc8f792030dc85474acdb48b1d43a7297731f9d65fb5e4963ee13ff8a25",
- "size": 226519774,
+ "version": "0.5.22",
+ "date": "2026-12-02",
+ "sha256": "d7b47f7b4daf8675883d0b31a8efe82492058d8c9daccb3b41014800f2991422",
+ "size": 226557302,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.21.exe.011"
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.22.exe.011"
  ],
- "notes": "Meshing tidak lagi berjalan berjam-jam lalu crash dump: pengulangan mesher dibatasi, peralihan otomatis ke metode cadangan dimatikan, permukaan yang tidak bisa di-mesh dicoba dengan geometri lain atau dilewati dengan peringatan yang menyebut namanya."
+ "notes": "Perbaikan error 'Not enough memory for this mesh ... also after coarsening': faktor pembesaran mesh dari Model Doctor kini benar-benar dipakai, dan mesh disesuaikan dengan memori komputer saat meshing tanpa membangun ulang geometri."
 }
