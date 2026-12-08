@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.5.1",
- "date": "2026-11-30",
- "file": "ALIEF_FEA_Rhino_v1.5.1.zip",
- "sha256": "3ff0e1d912c5cb5421e2350a5fb94b55dec76a40625139bbd00f7ef6b47900d8",
- "size": 2022150,
- "notes": "1.5.1: property index bisa dikecilkan / diminimize (ikon Index: Full > Small > Minimized > Off). 1.5.0: AF_Solids - solid nyata untuk 3D PDF ALIEF PDF PRO."
+ "version": "1.6.0",
+ "date": "2026-12-08",
+ "file": "ALIEF_FEA_Rhino_v1.6.0.zip",
+ "sha256": "f66e77655a306228fedc425a98f82220dc088505399f7c220984ce1c2f495e8a",
+ "size": 2165217,
+ "notes": "1.6.0: AF_Detail2D - gambar detail 2D dari model 3D (potongan frame / plan / bidang pelat) dengan ukuran pelat dan profil, dimensi jarak, diameter bukaan; disimpan sebagai DXF."
 }
