@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.9.1",
+ "version": "1.10.0",
  "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.9.1.zip",
- "sha256": "ea3f02db92d637ef57713b97ba9c103528577b577329b8ef19f900425648107f",
- "size": 2586953,
- "notes": "1.9.1: perbaikan - ukuran slot weld tersimpan dan isian perintah baru (manhole, kepala gambar, stok MTO) sekarang benar-benar diingat, juga di model lain. 1.9.0: AF_Manhole. 1.8.0: AF_SlotWeld."
+ "file": "ALIEF_FEA_Rhino_v1.10.0.zip",
+ "sha256": "b540f73b6681864a528245530cb721f36f266e1da37256ebaec743509860d3a9",
+ "size": 2590677,
+ "notes": "1.10.0: tipe profil baru - square bar (SB), hollow section (SHS / RHS), half round bar (HRB), pipe besar. 1.9.1: ukuran slot weld dan isian perintah baru benar-benar tersimpan. 1.9.0: AF_Manhole."
 }
