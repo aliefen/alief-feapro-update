@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.12.0",
+ "version": "1.12.1",
  "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.12.0.zip",
- "sha256": "70cfb0d3c1b3d67a756fed327d381fb1620fb66092fef70099baebc06c793008",
- "size": 2680877,
- "notes": "1.12.0: laporan AF_CutPlan dengan logo, gambar 3D, gambar cutting plan dan assembly; bracket (BK-) di daftar part dan cutting plan; Sheets Order / QTY Order. 1.11.0: AF_CutPlan."
+ "file": "ALIEF_FEA_Rhino_v1.12.1.zip",
+ "sha256": "9ffad70f5440d1616dae75fbe06b2fd977c2b5f0423f0b4c6de8715bf0a30dc5",
+ "size": 2681597,
+ "notes": "1.12.1: gambar 3D di sampul laporan AF_CutPlan sekarang tampilan isometrik model 3D (sebelumnya bisa terambil tampilan Top / gambar 2D). 1.12.0: logo, gambar cutting plan dan assembly di laporan, bracket BK-."
 }
