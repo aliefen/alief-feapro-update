@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.10.1",
+ "version": "1.11.0",
  "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.10.1.zip",
- "sha256": "d5bb550bd15d2483b9551b92d6fba8635715401593e4314c4a73ad0606482736",
- "size": 2592895,
- "notes": "1.10.1: 3D View lebih bersih (bidang rata tanpa gradasi, lengkung halus); profil yang menempel pada profil menerus dipotong di muka profil itu (tidak menembus). 1.10.0: square bar, hollow section, half round bar."
+ "file": "ALIEF_FEA_Rhino_v1.11.0.zip",
+ "sha256": "f055f0faeb305700efc953241d21d15899575ef8208296ed75b91c00150fae08",
+ "size": 2637942,
+ "notes": "1.11.0: AF_CutPlan - nama part otomatis, cutting plan pelat dan profil, laporan Word / PDF, DXF cutting plan dan assembly drawing. 1.10.1: tampilan 3D lebih bersih, sambungan profil dipotong di muka profil."
 }
