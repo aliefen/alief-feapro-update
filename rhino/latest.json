@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.10.0",
+ "version": "1.10.1",
  "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.10.0.zip",
- "sha256": "b540f73b6681864a528245530cb721f36f266e1da37256ebaec743509860d3a9",
- "size": 2590677,
- "notes": "1.10.0: tipe profil baru - square bar (SB), hollow section (SHS / RHS), half round bar (HRB), pipe besar. 1.9.1: ukuran slot weld dan isian perintah baru benar-benar tersimpan. 1.9.0: AF_Manhole."
+ "file": "ALIEF_FEA_Rhino_v1.10.1.zip",
+ "sha256": "d5bb550bd15d2483b9551b92d6fba8635715401593e4314c4a73ad0606482736",
+ "size": 2592895,
+ "notes": "1.10.1: 3D View lebih bersih (bidang rata tanpa gradasi, lengkung halus); profil yang menempel pada profil menerus dipotong di muka profil itu (tidak menembus). 1.10.0: square bar, hollow section, half round bar."
 }
