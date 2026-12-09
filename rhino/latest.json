@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.8.0",
+ "version": "1.9.0",
  "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.8.0.zip",
- "sha256": "5432e4a9ddda58ee9ac6457f42a0b7fd22f5d1719366c21d9e68f07b82f58510",
- "size": 2469632,
- "notes": "1.8.0: AF_SlotWeld - slot weld otomatis sepanjang garis acuan, ukuran per standar (AWS D1.1 / tipe kelas), jarak dari ujung garis. 1.7.0: AF_Weight, AF_Measure, AF_MTO ukuran stok, AF_Detail2D potongan X-Y-Z + kepala gambar."
+ "file": "ALIEF_FEA_Rhino_v1.9.0.zip",
+ "sha256": "df0aebac5d8b3aab80c53e0280bdebf05bf53acdb59af3bd1582008e74ea0449",
+ "size": 2586082,
+ "notes": "1.9.0: AF_Manhole (bukaan + coaming + flange + tutup; oval / ellipse / rectangle / circle), ukuran slot weld tersimpan dan bisa dipanggil lagi. 1.8.0: AF_SlotWeld. 1.7.0: AF_Weight, AF_Measure, AF_MTO ukuran stok, AF_Detail2D X-Y-Z + kepala gambar."
 }
