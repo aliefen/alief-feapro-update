@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.9.0",
+ "version": "1.9.1",
  "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.9.0.zip",
- "sha256": "df0aebac5d8b3aab80c53e0280bdebf05bf53acdb59af3bd1582008e74ea0449",
- "size": 2586082,
- "notes": "1.9.0: AF_Manhole (bukaan + coaming + flange + tutup; oval / ellipse / rectangle / circle), ukuran slot weld tersimpan dan bisa dipanggil lagi. 1.8.0: AF_SlotWeld. 1.7.0: AF_Weight, AF_Measure, AF_MTO ukuran stok, AF_Detail2D X-Y-Z + kepala gambar."
+ "file": "ALIEF_FEA_Rhino_v1.9.1.zip",
+ "sha256": "ea3f02db92d637ef57713b97ba9c103528577b577329b8ef19f900425648107f",
+ "size": 2586953,
+ "notes": "1.9.1: perbaikan - ukuran slot weld tersimpan dan isian perintah baru (manhole, kepala gambar, stok MTO) sekarang benar-benar diingat, juga di model lain. 1.9.0: AF_Manhole. 1.8.0: AF_SlotWeld."
 }
