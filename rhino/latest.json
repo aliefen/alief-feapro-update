@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.6.0",
- "date": "2026-12-08",
- "file": "ALIEF_FEA_Rhino_v1.6.0.zip",
- "sha256": "f66e77655a306228fedc425a98f82220dc088505399f7c220984ce1c2f495e8a",
- "size": 2165217,
- "notes": "1.6.0: AF_Detail2D - gambar detail 2D dari model 3D (potongan frame / plan / bidang pelat) dengan ukuran pelat dan profil, dimensi jarak, diameter bukaan; disimpan sebagai DXF."
+ "version": "1.7.0",
+ "date": "2026-12-09",
+ "file": "ALIEF_FEA_Rhino_v1.7.0.zip",
+ "sha256": "1aa03321de684d798acb766aa3fcecc20b4ccbff9ddd27f1983f0a9fe8e215e6",
+ "size": 2393201,
+ "notes": "1.7.0: AF_Weight (berat total + titik berat), AF_Measure (volume / luas), AF_MTO dengan ukuran stok pelat dan profil sendiri, AF_Detail2D potongan X-Y-Z sekaligus pada lembar dengan kepala gambar."
 }
