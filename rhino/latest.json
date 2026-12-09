@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.11.0",
+ "version": "1.12.0",
  "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.11.0.zip",
- "sha256": "f055f0faeb305700efc953241d21d15899575ef8208296ed75b91c00150fae08",
- "size": 2637942,
- "notes": "1.11.0: AF_CutPlan - nama part otomatis, cutting plan pelat dan profil, laporan Word / PDF, DXF cutting plan dan assembly drawing. 1.10.1: tampilan 3D lebih bersih, sambungan profil dipotong di muka profil."
+ "file": "ALIEF_FEA_Rhino_v1.12.0.zip",
+ "sha256": "70cfb0d3c1b3d67a756fed327d381fb1620fb66092fef70099baebc06c793008",
+ "size": 2680877,
+ "notes": "1.12.0: laporan AF_CutPlan dengan logo, gambar 3D, gambar cutting plan dan assembly; bracket (BK-) di daftar part dan cutting plan; Sheets Order / QTY Order. 1.11.0: AF_CutPlan."
 }
