@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.7.0",
+ "version": "1.8.0",
  "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.7.0.zip",
- "sha256": "1aa03321de684d798acb766aa3fcecc20b4ccbff9ddd27f1983f0a9fe8e215e6",
- "size": 2393201,
- "notes": "1.7.0: AF_Weight (berat total + titik berat), AF_Measure (volume / luas), AF_MTO dengan ukuran stok pelat dan profil sendiri, AF_Detail2D potongan X-Y-Z sekaligus pada lembar dengan kepala gambar."
+ "file": "ALIEF_FEA_Rhino_v1.8.0.zip",
+ "sha256": "5432e4a9ddda58ee9ac6457f42a0b7fd22f5d1719366c21d9e68f07b82f58510",
+ "size": 2469632,
+ "notes": "1.8.0: AF_SlotWeld - slot weld otomatis sepanjang garis acuan, ukuran per standar (AWS D1.1 / tipe kelas), jarak dari ujung garis. 1.7.0: AF_Weight, AF_Measure, AF_MTO ukuran stok, AF_Detail2D potongan X-Y-Z + kepala gambar."
 }
