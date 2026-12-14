@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.14.1",
+ "version": "1.14.2",
  "date": "2026-12-14",
- "file": "ALIEF_FEA_Rhino_v1.14.1.zip",
- "sha256": "88dd46815e253f805e98679f1799c9dbb7a8d18fd4f2645879cf33bda4a08d5d",
- "size": 2804795,
- "notes": "1.14.1: AF_Doctor Settings Automatic - membaca RAM kosong komputer dan memilih sendiri ukuran elemen yang muat (dipakai sebagai Global mesh size AF_Export) dan repair limit 10 - 20 mm; pilihan Manual tetap ada. 1.14.0: AF_Doctor - perbaikan otomatis edge pendek, celah, titik hampir bertemu, ujung profil, duplikat; perkiraan RAM."
+ "file": "ALIEF_FEA_Rhino_v1.14.2.zip",
+ "sha256": "21e0c16b72201bd1f376cbcbeb5976711a63423de27c7051de0cd9ca30d97d8c",
+ "size": 2809504,
+ "notes": "1.14.2: AF_Doctor - titik bernomor; laporan per titik menyebut pelat / profil yang bertemu dan alasannya, klik dua kali = pilih member + zoom; NEAR yang sudah tersambung jadi info STEP abu-abu, jarak < 0.5 mm dianggap tersambung; PIECE tidak muncul lagi untuk profil lengkung (hanya potongan nyata di antara tekukan)."
 }
