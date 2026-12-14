@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.13.0",
- "date": "2026-12-09",
- "file": "ALIEF_FEA_Rhino_v1.13.0.zip",
- "sha256": "da53e4a2259265cc7da2d9df477976770cc4eb05ce749d39842cf19c9e035473",
- "size": 2747880,
- "notes": "1.13.0: AF_GA - gambar general arrangement (atas, depan, samping, isometrik) dengan ukuran, DXF. Semua DXF: tebal garis, putus-putus dan tinggi teks proporsional menurut kaidah gambar teknik. 1.12.1: gambar 3D sampul laporan."
+ "version": "1.14.0",
+ "date": "2026-12-14",
+ "file": "ALIEF_FEA_Rhino_v1.14.0.zip",
+ "sha256": "a5aabd4b55ad15a73a24da467d9339e168a22815051902b535f939f71ae8f4a5",
+ "size": 2802625,
+ "notes": "1.14.0: AF_Doctor - model doctor sebelum running FEA: memperbaiki otomatis edge pelat pendek, titik yang hampir bertemu, sudut pelat yang kurang / kebablasan dari pelat lain, celah di butt / seam, ujung profil yang kurang, member dobel; perkiraan RAM termasuk detail kecil, ukuran elemen yang muat dan pembagian model dengan Limit X."
 }
