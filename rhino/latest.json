@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.14.0",
+ "version": "1.14.1",
  "date": "2026-12-14",
- "file": "ALIEF_FEA_Rhino_v1.14.0.zip",
- "sha256": "a5aabd4b55ad15a73a24da467d9339e168a22815051902b535f939f71ae8f4a5",
- "size": 2802625,
- "notes": "1.14.0: AF_Doctor - model doctor sebelum running FEA: memperbaiki otomatis edge pelat pendek, titik yang hampir bertemu, sudut pelat yang kurang / kebablasan dari pelat lain, celah di butt / seam, ujung profil yang kurang, member dobel; perkiraan RAM termasuk detail kecil, ukuran elemen yang muat dan pembagian model dengan Limit X."
+ "file": "ALIEF_FEA_Rhino_v1.14.1.zip",
+ "sha256": "88dd46815e253f805e98679f1799c9dbb7a8d18fd4f2645879cf33bda4a08d5d",
+ "size": 2804795,
+ "notes": "1.14.1: AF_Doctor Settings Automatic - membaca RAM kosong komputer dan memilih sendiri ukuran elemen yang muat (dipakai sebagai Global mesh size AF_Export) dan repair limit 10 - 20 mm; pilihan Manual tetap ada. 1.14.0: AF_Doctor - perbaikan otomatis edge pendek, celah, titik hampir bertemu, ujung profil, duplikat; perkiraan RAM."
 }
