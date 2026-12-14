@@ -1,21 +1,21 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.22",
- "date": "2026-12-02",
- "sha256": "d7b47f7b4daf8675883d0b31a8efe82492058d8c9daccb3b41014800f2991422",
- "size": 226557302,
+ "version": "0.5.23",
+ "date": "2026-12-14",
+ "sha256": "5aac803018db4b05ad497d5d6edca4ad4d9b1e7a66ac8415752f94d44749c463",
+ "size": 227686462,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.22.exe.011"
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.23.exe.011"
  ],
- "notes": "Perbaikan error 'Not enough memory for this mesh ... also after coarsening': faktor pembesaran mesh dari Model Doctor kini benar-benar dipakai, dan mesh disesuaikan dengan memori komputer saat meshing tanpa membangun ulang geometri."
+ "notes": "Versi 0.5.23 (14 Des 2026) - model besar aft/fwd: (1) matriks kekakuan dirakit hemat memori (puncak +-3x lebih kecil) dan solver iteratif per node (PCG + multigrid) dipakai otomatis bila solver langsung tidak muat - tanpa error 'Not enough memory'; (2) geometri hasil potong disimpan: pass kedua / percobaan ulang Doctor tidak memotong ulang (FORE_PEAK: +-30 menit -> 15 detik); (3) bagian kecil yang tidak tersambung dihitung terpisah; bila solver iteratif tidak konvergen program menyebut lokasi & nama pelat bagian yang hampir lepas, Doctor memindah tumpuan Ux satu titik ke pelat memanjang atau memakai solver langsung; (4) edge pendek di model besar tidak lagi memperhalus mesh; (5) tombol Stop, proses meshing ikut berhenti bila program ditutup, sisa proses lama dihentikan otomatis."
 }
