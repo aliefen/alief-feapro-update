@@ -1,21 +1,21 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.23",
- "date": "2026-12-14",
- "sha256": "5aac803018db4b05ad497d5d6edca4ad4d9b1e7a66ac8415752f94d44749c463",
- "size": 227686462,
+ "version": "0.5.24",
+ "date": "2026-12-16",
+ "sha256": "e3ed8c1221fbd437c6740ec129d31172e920820d2d40d7168b749c22523cec44",
+ "size": 228565132,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.23.exe.011"
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.24.exe.011"
  ],
- "notes": "Versi 0.5.23 (14 Des 2026) - model besar aft/fwd: (1) matriks kekakuan dirakit hemat memori (puncak +-3x lebih kecil) dan solver iteratif per node (PCG + multigrid) dipakai otomatis bila solver langsung tidak muat - tanpa error 'Not enough memory'; (2) geometri hasil potong disimpan: pass kedua / percobaan ulang Doctor tidak memotong ulang (FORE_PEAK: +-30 menit -> 15 detik); (3) bagian kecil yang tidak tersambung dihitung terpisah; bila solver iteratif tidak konvergen program menyebut lokasi & nama pelat bagian yang hampir lepas, Doctor memindah tumpuan Ux satu titik ke pelat memanjang atau memakai solver langsung; (4) edge pendek di model besar tidak lagi memperhalus mesh; (5) tombol Stop, proses meshing ikut berhenti bila program ditutup, sisa proses lama dihentikan otomatis."
+ "notes": "Versi 0.5.24: (1) Class sea load menurut RINA Rules for Ships Pt B 1.7.2026 - Ch 5 Sec 5 load case a (crest), a (trough), b, c, d (L >= 90 m) atau Ch 8 Sec 1 (L < 90 m); setiap load case RINA menjadi load case dan kombinasi kelas sendiri; lebar garis air BW diukur dari lambung model. (2) Model kapal panjang per blok aft / midship / fwd: L kapal utuh + posisi blok dari AE, tekanan dihitung di posisi sebenarnya; data kapal bisa disimpan / dibuka dari file. (3) Pelat lengkung / tidak beraturan: surface yang gagal di-mesh dicoba ulang sendiri (Frontal-Delaunay, Delaunay) lalu dengan proyeksi - tanpa pemotongan geometri ulang dan tanpa surface LEFT OUT; pelat hampir datar dibuat bidang datar sejati."
 }
