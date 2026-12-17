@@ -1,21 +1,21 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.24",
- "date": "2026-12-16",
- "sha256": "e3ed8c1221fbd437c6740ec129d31172e920820d2d40d7168b749c22523cec44",
- "size": 228565132,
+ "version": "0.5.25",
+ "date": "2026-12-17",
+ "sha256": "8447a935b46911bdd242178d741035ffd5d412d09242317d6e1fefd4e57030bf",
+ "size": 228570129,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.24.exe.011"
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.25.exe.011"
  ],
- "notes": "Versi 0.5.24: (1) Class sea load menurut RINA Rules for Ships Pt B 1.7.2026 - Ch 5 Sec 5 load case a (crest), a (trough), b, c, d (L >= 90 m) atau Ch 8 Sec 1 (L < 90 m); setiap load case RINA menjadi load case dan kombinasi kelas sendiri; lebar garis air BW diukur dari lambung model. (2) Model kapal panjang per blok aft / midship / fwd: L kapal utuh + posisi blok dari AE, tekanan dihitung di posisi sebenarnya; data kapal bisa disimpan / dibuka dari file. (3) Pelat lengkung / tidak beraturan: surface yang gagal di-mesh dicoba ulang sendiri (Frontal-Delaunay, Delaunay) lalu dengan proyeksi - tanpa pemotongan geometri ulang dan tanpa surface LEFT OUT; pelat hampir datar dibuat bidang datar sejati."
+ "notes": "Versi 0.5.25: error 'Not enough memory ... needs the general factorisation' pada model besar diperbaiki. Faktor solver direct sekarang dinilai dengan backward error per baris (dulu residual biasa menolak faktor yang benar bila ada member sangat kaku di samping pelat tipis, lalu meminta LU umum 6x memori). Matriks singular dilaporkan sebagai bagian lepas; Model Doctor memasang pegas lemah di mesh yang sama. Bila solver direct tidak muat, Doctor memakai solver iterative di mesh yang sama sebelum memperkasar mesh; memperkasar mesh dihentikan bila persamaan tidak turun. Tombol Fix selected di dialog Analysis failed sekarang memperbaiki (memori -> solver iterative, mekanisme -> pegas stabilisasi). Laporan: kolom Backward error."
 }
