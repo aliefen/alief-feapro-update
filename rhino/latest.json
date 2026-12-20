@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.14.2",
- "date": "2026-12-14",
- "file": "ALIEF_FEA_Rhino_v1.14.2.zip",
- "sha256": "21e0c16b72201bd1f376cbcbeb5976711a63423de27c7051de0cd9ca30d97d8c",
- "size": 2809504,
- "notes": "1.14.2: AF_Doctor - titik bernomor; laporan per titik menyebut pelat / profil yang bertemu dan alasannya, klik dua kali = pilih member + zoom; NEAR yang sudah tersambung jadi info STEP abu-abu, jarak < 0.5 mm dianggap tersambung; PIECE tidak muncul lagi untuk profil lengkung (hanya potongan nyata di antara tekukan)."
+ "version": "1.15.0",
+ "date": "2026-12-21",
+ "file": "ALIEF_FEA_Rhino_v1.15.0.zip",
+ "sha256": "db3fc1c6bd25c9b3b7dd0b7e060ec0e8fa80c2a81c79b61017d81565ed49276b",
+ "size": 3059055,
+ "notes": "1.15.0: AF_Production - production drawing blok: pembagian pelat ke ukuran stok (butt zig-zag tanpa simpang 4, jauh dari stiffener / web, IACS Rec. 47 Tabel 8.7), sambungan blok, cut-out dan scallop otomatis (angle / bulb / flat bar / T-bar sesuai detail galangan), nomor part, nesting dengan garis marking, daftar potong profil, assembly sheet A3, report Word / PDF, DXF Cambria + DWG. AF_Flange - flange pelat ditekuk (web + flange)."
 }
