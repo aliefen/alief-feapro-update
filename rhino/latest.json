@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.15.1",
+ "version": "1.16.0",
  "date": "2026-12-21",
- "file": "ALIEF_FEA_Rhino_v1.15.1.zip",
- "sha256": "b808311bdddc4645a55f4cb97355d3359a0e142c9d1c678ae5c50b7797591ebb",
- "size": 3117203,
- "notes": "1.15.1: AF_Production - cut-out sesuai detail galangan (scalop.dxf): R = c otomatis menurut tinggi profil (T 50.8 R10, BP 76.2 R15, h >= 125 R25), lebar bulb asli (BP 76.2x5.6 = 27 dari web); sheet CUT-OUT DETAIL dan SCALLOP OVER WELD SEAM di production drawing."
+ "file": "ALIEF_FEA_Rhino_v1.16.0.zip",
+ "sha256": "40fd122f987ab39fb2ab34eea27fc61b28b65ec1666cb48cda4bc8e4cfe23964",
+ "size": 3186046,
+ "notes": "1.16.0: AF_Production - pelat lengkung dibentangkan otomatis (flat pattern), lalu dibagi, diberi nomor part dan di-nesting seperti pelat datar; bilga / flare tepat, lengkung dua arah diberi pola terdekat dengan stretch dilaporkan; garis gading di part, label ROLL / PRESS, view DEVELOPED, tabel report; floor / web di atas pelat lengkung dikenali (cut-out, scallop)."
 }
