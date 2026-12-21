@@ -1,9 +1,9 @@
 {
  "product": "ALIEF_FEA_RHINO",
- "version": "1.15.0",
+ "version": "1.15.1",
  "date": "2026-12-21",
- "file": "ALIEF_FEA_Rhino_v1.15.0.zip",
- "sha256": "db3fc1c6bd25c9b3b7dd0b7e060ec0e8fa80c2a81c79b61017d81565ed49276b",
- "size": 3059055,
- "notes": "1.15.0: AF_Production - production drawing blok: pembagian pelat ke ukuran stok (butt zig-zag tanpa simpang 4, jauh dari stiffener / web, IACS Rec. 47 Tabel 8.7), sambungan blok, cut-out dan scallop otomatis (angle / bulb / flat bar / T-bar sesuai detail galangan), nomor part, nesting dengan garis marking, daftar potong profil, assembly sheet A3, report Word / PDF, DXF Cambria + DWG. AF_Flange - flange pelat ditekuk (web + flange)."
+ "file": "ALIEF_FEA_Rhino_v1.15.1.zip",
+ "sha256": "b808311bdddc4645a55f4cb97355d3359a0e142c9d1c678ae5c50b7797591ebb",
+ "size": 3117203,
+ "notes": "1.15.1: AF_Production - cut-out sesuai detail galangan (scalop.dxf): R = c otomatis menurut tinggi profil (T 50.8 R10, BP 76.2 R15, h >= 125 R25), lebar bulb asli (BP 76.2x5.6 = 27 dari web); sheet CUT-OUT DETAIL dan SCALLOP OVER WELD SEAM di production drawing."
 }
