@@ -1,21 +1,21 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.25",
- "date": "2026-12-17",
- "sha256": "8447a935b46911bdd242178d741035ffd5d412d09242317d6e1fefd4e57030bf",
- "size": 228570129,
+ "version": "0.5.26",
+ "date": "2026-12-22",
+ "sha256": "ccbace5e5dbbe71d2e266c866ff862d9fb7be900423db113defd93743f98ce4f",
+ "size": 228580610,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.25.exe.011"
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.26.exe.011"
  ],
- "notes": "Versi 0.5.25: error 'Not enough memory ... needs the general factorisation' pada model besar diperbaiki. Faktor solver direct sekarang dinilai dengan backward error per baris (dulu residual biasa menolak faktor yang benar bila ada member sangat kaku di samping pelat tipis, lalu meminta LU umum 6x memori). Matriks singular dilaporkan sebagai bagian lepas; Model Doctor memasang pegas lemah di mesh yang sama. Bila solver direct tidak muat, Doctor memakai solver iterative di mesh yang sama sebelum memperkasar mesh; memperkasar mesh dihentikan bila persamaan tidak turun. Tombol Fix selected di dialog Analysis failed sekarang memperbaiki (memori -> solver iterative, mekanisme -> pegas stabilisasi). Laporan: kolom Backward error."
+ "notes": "Versi 0.5.26: model yang dulu berhasil tetapi di 0.5.24/0.5.25 berakhir 'RESULTS NOT VALID: mechanism' diperbaiki. Pelat yang sedikit melengkung (model ekspor Rhino dekat lambung) tidak lagi terlepas dari pelat tetangganya: mesher hanya memproyeksikan pelat dengan simpangan <= 0,01 mm; gap healing Model Doctor mengabaikan celah semu di pelat melengkung; pelat tidak rata tidak lagi diproyeksikan otomatis; perbaikan baru CORNER_GAP menyatukan kembali sudut pelat yang bergeser 0,01-1 mm. Geometri potong tersimpan dari 0.5.24/0.5.25 dibuat ulang."
 }
