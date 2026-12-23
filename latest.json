@@ -1,21 +1,21 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.27",
- "date": "2026-12-22",
- "sha256": "062971d5eec90935dde955d4565a8f7d0112ea122e6ed29d5cec01ab585f5609",
- "size": 228604420,
+ "version": "0.5.28",
+ "date": "2026-12-23",
+ "sha256": "29892bcf1d9a65d6c7d9eeb2e4e1ff85459b7deed4f7662b87ad1fa87f09ac7b",
+ "size": 228600328,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.27.exe.011"
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.28.exe.011"
  ],
- "notes": "Versi 0.5.27: (1) Profil yang dibuat sepanjang surface lambung lengkung tetapi berjarak beberapa mm-cm darinya sekarang tersambung ke surface (KAKAP NATUNA FR 59-70: longitudinal sisi tadinya tidak menempel ke pelat sisi -> mekanisme). (2) Model Doctor CAD_GAP: tepi pelat yang berhenti sampai 150 mm sebelum surface lengkung diperpanjang mengikuti surface. (3) Solver iterative macet -> Doctor langsung memakai solver direct dengan pegas lemah. (4) Pesan 'No load case to solve' yang salah dihapus. (5) Meshing adaptif seperti ANSYS: Mesh > Settings > Adaptive mesh - perhalus di mana galat tegangan terbesar sampai hasil konvergen; tabel konvergensi di log dan laporan."
+ "notes": "Versi 0.5.28: hasil RUN terakhir disimpan di file project (.alfea) - mesh, lendutan, tegangan, reaksi, code check, pesan Doctor, fatigue. Saat file dibuka hasil langsung tampil tanpa RUN ulang, selama model tidak berubah sejak RUN itu (bila berubah, hasil lama tidak dipakai dan log menyebut alasannya). Setelah RUN hasil langsung disimpan bila model di disk sama dengan yang di-RUN, selain itu dengan Ctrl+S. Bisa dimatikan di Analysis > Settings > Results in the file."
 }
