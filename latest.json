@@ -1,23 +1,23 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.29",
+ "version": "0.5.30",
  "date": "2026-12-25",
- "sha256": "c2b934df15d51d4d0f114008755a62cfef565d4b9188acbf67bfe8c28839ea65",
- "size": 269448559,
+ "sha256": "92a7bf6b53ed3253f6ff1b275101a9b64d601f148fff3f955f7d7368f23a540c",
+ "size": 269983192,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.011",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.012",
-  "ALIEF_FEAPRO_Setup_0.5.29.exe.013"
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.011",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.012",
+  "ALIEF_FEAPRO_Setup_0.5.30.exe.013"
  ],
- "notes": "Versi 0.5.29: solver langsung baru (Intel oneMKL PARDISO - Cholesky, semua core): RAM sekitar sepertiga, jauh lebih cepat; RAM dihitung pasti sebelum mulai dan faktor ditulis ke disk bila tidak muat (tidak lagi 'Not enough memory'). Bonded edges: tepi pelat / profil yang berhenti beberapa mm dari pelat lain diikat otomatis. Bagian kecil yang lepas dikeluarkan dari analisa (peringatan LOOSE_PARTS), bukan lagi 'RESULTS NOT VALID'. Cek keseimbangan beban blok kapal (LOAD_BALANCE) dan Support zone. Crash dump meshing akibat perbaikan sudut diperbaiki. Panduan bab 10.25."
+ "notes": "Versi 0.5.30: tampilan baru (font Inter lebih kecil, warna dan ikon modern, bidang kerja lebih luas). Beban muatan sesuai kelas di Analysis > Cargo: deck cargo, curah kering, tumpukan kontainer, muatan berat satuan, dikalikan (1 + av) dengan av rumus BKI atau diisi dari rule. Laporan: gambar ringkasan hasil dan ilustrasi beban muatan dengan rujukan rule. Termasuk semua perbaikan 0.5.29 (solver PARDISO, bonded edges, cek keseimbangan beban). Panduan bab 10.26."
 }
