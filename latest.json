@@ -1,21 +1,23 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.28",
- "date": "2026-12-23",
- "sha256": "29892bcf1d9a65d6c7d9eeb2e4e1ff85459b7deed4f7662b87ad1fa87f09ac7b",
- "size": 228600328,
+ "version": "0.5.29",
+ "date": "2026-12-25",
+ "sha256": "c2b934df15d51d4d0f114008755a62cfef565d4b9188acbf67bfe8c28839ea65",
+ "size": 269448559,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.28.exe.011"
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.011",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.012",
+  "ALIEF_FEAPRO_Setup_0.5.29.exe.013"
  ],
- "notes": "Versi 0.5.28: hasil RUN terakhir disimpan di file project (.alfea) - mesh, lendutan, tegangan, reaksi, code check, pesan Doctor, fatigue. Saat file dibuka hasil langsung tampil tanpa RUN ulang, selama model tidak berubah sejak RUN itu (bila berubah, hasil lama tidak dipakai dan log menyebut alasannya). Setelah RUN hasil langsung disimpan bila model di disk sama dengan yang di-RUN, selain itu dengan Ctrl+S. Bisa dimatikan di Analysis > Settings > Results in the file."
+ "notes": "Versi 0.5.29: solver langsung baru (Intel oneMKL PARDISO - Cholesky, semua core): RAM sekitar sepertiga, jauh lebih cepat; RAM dihitung pasti sebelum mulai dan faktor ditulis ke disk bila tidak muat (tidak lagi 'Not enough memory'). Bonded edges: tepi pelat / profil yang berhenti beberapa mm dari pelat lain diikat otomatis. Bagian kecil yang lepas dikeluarkan dari analisa (peringatan LOOSE_PARTS), bukan lagi 'RESULTS NOT VALID'. Cek keseimbangan beban blok kapal (LOAD_BALANCE) dan Support zone. Crash dump meshing akibat perbaikan sudut diperbaiki. Panduan bab 10.25."
 }
