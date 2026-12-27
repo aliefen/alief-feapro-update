@@ -1,23 +1,23 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.30",
- "date": "2026-12-25",
- "sha256": "92a7bf6b53ed3253f6ff1b275101a9b64d601f148fff3f955f7d7368f23a540c",
- "size": 269983192,
+ "version": "0.5.31",
+ "date": "2026-12-27",
+ "sha256": "fdc801869dfb04b6e0df0047ad74a69b9f08c80fd224c6a4bd49dbff9a178752",
+ "size": 270024094,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.011",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.012",
-  "ALIEF_FEAPRO_Setup_0.5.30.exe.013"
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.011",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.012",
+  "ALIEF_FEAPRO_Setup_0.5.31.exe.013"
  ],
- "notes": "Versi 0.5.30: tampilan baru (font Inter lebih kecil, warna dan ikon modern, bidang kerja lebih luas). Beban muatan sesuai kelas di Analysis > Cargo: deck cargo, curah kering, tumpukan kontainer, muatan berat satuan, dikalikan (1 + av) dengan av rumus BKI atau diisi dari rule. Laporan: gambar ringkasan hasil dan ilustrasi beban muatan dengan rujukan rule. Termasuk semua perbaikan 0.5.29 (solver PARDISO, bonded edges, cek keseimbangan beban). Panduan bab 10.26."
+ "notes": "Versi 0.5.31: blok haluan / buritan kini bisa di-mesh - permukaan lengkung dan profil di atasnya diikat (tied / bonded), tidak lagi dipotong (Mesh > Settings > Curved surfaces). Pelat melengkung dan pelat berlubang tidak lagi macet atau crash. Tumpuan blok ujung (Support class rule > Fore or aft end block). Bagian lepas dengan tumpuan tidak cukup dibiarkan di luar analisa. Tampilan cerah (biru cerah dan hijau segar). Analysis > Hull girder: cek kekuatan memanjang IACS UR S7 / S4 / S11. Laporan tema Bright 2027. Panduan bab 10.27."
 }
