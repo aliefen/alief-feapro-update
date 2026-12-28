@@ -1,23 +1,23 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.32",
- "date": "2026-12-28",
- "sha256": "fc76c202c59a3f2fe6eff977f4db4aabc536f3466b568f5098fd388c9a18519c",
- "size": 270137940,
+ "version": "0.5.33",
+ "date": "2026-12-29",
+ "sha256": "3b977cd1e8b18bf0ce2b7d26f8030483d3a000f98348caebfada5f46223e5d26",
+ "size": 270156906,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.011",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.012",
-  "ALIEF_FEAPRO_Setup_0.5.32.exe.013"
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.011",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.012",
+  "ALIEF_FEAPRO_Setup_0.5.33.exe.013"
  ],
- "notes": "Pelat berlubang kini menyatu dengan pelat yang memotongnya (model berlubang dari versi lama perlu dihitung ulang); report otomatis setelah analisis tanpa hitung ulang; pemeriksaan sambungan, celah dan web hilang; hull balance; fatigue cara RINA"
+ "notes": "Beban laut di sekat potong, tumpuan sekat, kriteria RINA 2026, pegas stabilisasi, mesh permukaan lengkung, Doctor penegar rebah / tidak menempel"
 }
