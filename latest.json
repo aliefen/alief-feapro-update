@@ -1,23 +1,23 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.33",
+ "version": "0.5.34",
  "date": "2026-12-29",
- "sha256": "3b977cd1e8b18bf0ce2b7d26f8030483d3a000f98348caebfada5f46223e5d26",
- "size": 270156906,
+ "sha256": "68f91413f916c822383b48fd69012f59e7b6197f2289db8cb4f97f05d8a2678a",
+ "size": 270148325,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.011",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.012",
-  "ALIEF_FEAPRO_Setup_0.5.33.exe.013"
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.011",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.012",
+  "ALIEF_FEAPRO_Setup_0.5.34.exe.013"
  ],
- "notes": "Beban laut di sekat potong, tumpuan sekat, kriteria RINA 2026, pegas stabilisasi, mesh permukaan lengkung, Doctor penegar rebah / tidak menempel"
+ "notes": "Report B for the RINA fatigue assessment; results stay after OK in the settings; full tank volumes on faceted hulls (create the tank loads again); files with many tank plates open fast; numbers of the midship drawing; values in the strips at the cut are listed."
 }
