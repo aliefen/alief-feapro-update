@@ -1,23 +1,23 @@
 {
  "product": "ALIEF_FEAPRO",
- "version": "0.5.34",
- "date": "2026-12-29",
- "sha256": "68f91413f916c822383b48fd69012f59e7b6197f2289db8cb4f97f05d8a2678a",
- "size": 270148325,
+ "version": "0.5.35",
+ "date": "2026-12-30",
+ "sha256": "e9ec6a74edc3eb4e3bb232cfd867ae1669b257bed277e8180ebe5a82971603f4",
+ "size": 270200555,
  "parts": [
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.001",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.002",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.003",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.004",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.005",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.006",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.007",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.008",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.009",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.010",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.011",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.012",
-  "ALIEF_FEAPRO_Setup_0.5.34.exe.013"
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.001",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.002",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.003",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.004",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.005",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.006",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.007",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.008",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.009",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.010",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.011",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.012",
+  "ALIEF_FEAPRO_Setup_0.5.35.exe.013"
  ],
- "notes": "Report B for the RINA fatigue assessment; results stay after OK in the settings; full tank volumes on faceted hulls (create the tank loads again); files with many tank plates open fast; numbers of the midship drawing; values in the strips at the cut are listed."
+ "notes": "Stored results are final on every computer: shown with little memory, never calculated again by opening, saving or reports; RUN asks first; a changed model keeps a copy of the file with its results. RINA fatigue: criterion for ends of ordinary stiffeners [6.3], list of connections to be renewed for a target year. Face plates of primary members averaged like the plating."
 }
